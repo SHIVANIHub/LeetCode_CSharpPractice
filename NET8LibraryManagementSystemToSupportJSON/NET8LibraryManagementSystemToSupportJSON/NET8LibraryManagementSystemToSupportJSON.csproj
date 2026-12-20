@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  
+			  <!-- For now disabling AOT (Ahead of Time) 
+			  (which does JIT Compilation at runtime so it gains benefits like Faster startup, Smaller memory usage, Single executable) 
+			  feature since am using JsonSerializer and it throwing "RequiresUnreferencedCodeAttribute" -->
+			  <!-- Implies: "During Native AOT / Trimming, I cannot guarantee that JsonSerializer will know about all types at runtime." -->
+			  <!-- Because: JsonSerializer.Serialize<List<Book>>(....) uses reflection internally.
+					And AOT tries to remove ("trim") unused code to make the executable smaller. -->
+			  <!-- For Learning Purposes: You can safely ignore this warning for now and disable it-->
+	  <!-- PublishAot>true</PublishAot -->
+	  
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+</Project>

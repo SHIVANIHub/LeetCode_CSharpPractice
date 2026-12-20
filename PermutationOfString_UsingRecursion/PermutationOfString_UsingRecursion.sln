@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PermutationOfString_UsingRecursion", "PermutationOfString_UsingRecursion\PermutationOfString_UsingRecursion.csproj", "{FD6329B9-5B5A-4FFB-8BBE-24540704C8D0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD6329B9-5B5A-4FFB-8BBE-24540704C8D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD6329B9-5B5A-4FFB-8BBE-24540704C8D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD6329B9-5B5A-4FFB-8BBE-24540704C8D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD6329B9-5B5A-4FFB-8BBE-24540704C8D0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {932BDA75-D109-48FD-83C9-7F8D6E23D5EF}
+	EndGlobalSection
+EndGlobal

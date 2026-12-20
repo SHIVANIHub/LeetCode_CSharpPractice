@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35514.174 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxSumSubarrayOfSizeK_SlidingWindow", "MaxSumSubarrayOfSizeK_SlidingWindow\MaxSumSubarrayOfSizeK_SlidingWindow.csproj", "{926CDE0E-3DA1-41F5-B592-1E47D7E33209}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{926CDE0E-3DA1-41F5-B592-1E47D7E33209}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{926CDE0E-3DA1-41F5-B592-1E47D7E33209}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{926CDE0E-3DA1-41F5-B592-1E47D7E33209}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{926CDE0E-3DA1-41F5-B592-1E47D7E33209}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
