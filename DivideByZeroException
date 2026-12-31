@@ -1,0 +1,80 @@
+using System;
+using System.Collections.Generic;
+//using System.Linq;
+//using System.Text;
+//using System.Threading.Tasks;
+
+namespace Exam
+{
+    public class Division
+    {
+        public int Number { get; set; }
+    }
+    public class Program
+    {
+        public static void Main(String[] args)
+        {
+            /*
+            //using Arrays
+            int[] num = { 1, 2, 0, 8, 9 };
+            for (var i = 0; i < num.Length; i++)
+            {
+                try
+                {
+                    Console.WriteLine($"{num[i]}/{num[i]} = {num[i] / num[i]}");
+                }
+                catch (Exception e)
+                {
+                    Console.WriteLine($"Caught an exception - {e.Message}");
+                }
+            }
+            */
+
+            //using Collections
+            List<Division> numList = new List<Division>(); // { 1, 2, 0, 8, 9 };
+
+            string choice = null;
+            do
+            {
+                Console.WriteLine("Enter any number:");
+                try
+                {
+                    int input = int.Parse(Console.ReadLine());
+
+                    Division div = new Division() { Number = input };
+
+                    numList.Add(div);
+                    Console.WriteLine("\n\nNumber added to list successfully.");
+
+                    Console.WriteLine("\n\nDo you wish to continue to add next number? (Yes/No):");
+                    choice = Console.ReadLine();
+                    Console.WriteLine("\n\n");
+                }
+                catch (Exception ex) {
+                    Console.WriteLine($"Caught an exception - {ex.Message}\n");
+                }
+            } while (choice == "Yes" || choice == "yes" || choice == "Y" || choice == "y");
+            
+            Console.WriteLine($"\n\n The numbers in list:");
+            foreach (Division item in numList) 
+            {
+                Console.WriteLine($"{item.Number}");
+            }
+
+            Console.WriteLine("\n\nRESULT:");
+            foreach (var item1 in numList)
+            {
+                try
+                {
+                    Console.WriteLine($"{item1.Number / item1.Number}");
+                }
+                catch (Exception e)
+                {
+                    Console.WriteLine($"Caught an exception - {e}");
+                }
+            }
+
+            Console.ReadKey();
+        }
+    }
+}
